@@ -1,5 +1,5 @@
 name: calc_vault
-description: A secure calculator vault application
+description: 電卓 - セキュア暗号化ファイルマネージャー（電卓偽装型）
 publish_to: 'none'
 version: 1.0.0+1
 

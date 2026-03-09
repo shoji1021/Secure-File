@@ -24,3 +24,8 @@ Thumbs.db
 
 # Keep lib/ directory for source code!
 
+# Android signing (security - do not commit)
+android/key.properties
+android/release-key.jks
+android/app/build.gradle.kts.bak
+
